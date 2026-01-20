@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Recs - Intelligent Recommendation Engine",
+  "description": "A high-performance, Netflix-style recommendation system that utilizes collaborative filtering and Gemini AI reasoning to provide explainable, personalized item suggestions based on user interaction data.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
